@@ -521,7 +521,8 @@
       "endDate": "2026-12-08",
       "note": "",
       "time": "",
-      "typeId": "muuyt848e9nr"
+      "typeId": "muuyt848e9nr",
+      "done": true
     },
     {
       "id": "mx8a3q4hymik",
@@ -530,7 +531,8 @@
       "endDate": "2026-12-09",
       "note": "",
       "time": "",
-      "typeId": "mvue2qlvzo6z"
+      "typeId": "mvue2qlvzo6z",
+      "done": true
     }
   ],
   "msTypes": [
@@ -957,7 +959,8 @@
           "date": "2026-12-11",
           "endDate": "2026-12-11",
           "note": "",
-          "time": ""
+          "time": "",
+          "done": true
         }
       ],
       "createdAt": 1778827464732,
