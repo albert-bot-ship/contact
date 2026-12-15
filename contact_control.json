@@ -49,7 +49,7 @@
     },
     {
       "id": "mp6lyrozvr03",
-      "name": "曾筠涵",
+      "name": "朱宏欣",
       "role": "裕昇",
       "contactType": "規劃團隊",
       "description": "開計、可規",
@@ -447,6 +447,22 @@
       "addrTitle": "",
       "address": "",
       "note": ""
+    },
+    {
+      "id": "mxo91pu4gii2",
+      "createdAt": 1797311812108,
+      "name": "張小姐",
+      "role": "中環",
+      "contactType": "承辦",
+      "description": "環境現況調查",
+      "phone": "02-22939338",
+      "email": "",
+      "lineId": "",
+      "postalCode": "",
+      "addrCompany": "",
+      "addrTitle": "",
+      "address": "",
+      "note": ""
     }
   ],
   "categoryStageTemplates": {
@@ -746,6 +762,13 @@
           "id": "muz5hgxw7o7n",
           "logs": [],
           "contactId": "mp6lyrozvr03",
+          "primary": false,
+          "caseNote": ""
+        },
+        {
+          "id": "mxo91pu44aqv",
+          "logs": [],
+          "contactId": "mxo91pu4gii2",
           "primary": false,
           "caseNote": ""
         }
