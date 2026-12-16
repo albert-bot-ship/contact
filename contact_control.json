@@ -714,7 +714,16 @@
       "clientPostal": "",
       "clientAddress": "",
       "memo": "",
-      "milestones": [],
+      "milestones": [
+        {
+          "id": "mxpozi06wuou",
+          "label": "物化點位現勘",
+          "date": "2026-12-29",
+          "endDate": "2026-12-29",
+          "note": "",
+          "time": ""
+        }
+      ],
       "stages": [
         {
           "id": "muz5dtgvplqv",
