@@ -549,6 +549,33 @@
       "time": "",
       "typeId": "mvue2qlvzo6z",
       "done": true
+    },
+    {
+      "id": "mxwo8jvwvi4k",
+      "label": "雙周會",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
+      "note": "",
+      "time": "",
+      "typeId": "muuyt848e9nr"
+    },
+    {
+      "id": "mxwo8uloe5p2",
+      "label": "雙周會",
+      "date": "2027-01-11",
+      "endDate": "2027-01-11",
+      "note": "",
+      "time": "",
+      "typeId": "muuyt848e9nr"
+    },
+    {
+      "id": "mxwo9qc6bzk2",
+      "label": "雙周會",
+      "date": "2027-01-25",
+      "endDate": "2027-01-25",
+      "note": "",
+      "time": "",
+      "typeId": "muuyt848e9nr"
     }
   ],
   "msTypes": [
