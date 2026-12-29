@@ -557,7 +557,8 @@
       "endDate": "2026-12-28",
       "note": "",
       "time": "",
-      "typeId": "muuyt848e9nr"
+      "typeId": "muuyt848e9nr",
+      "done": true
     },
     {
       "id": "mxwo8uloe5p2",
@@ -757,7 +758,8 @@
           "date": "2026-12-29",
           "endDate": "2026-12-29",
           "note": "",
-          "time": ""
+          "time": "",
+          "done": true
         }
       ],
       "stages": [
@@ -1126,7 +1128,8 @@
           "date": "2026-12-31",
           "endDate": "2026-12-31",
           "note": "",
-          "time": ""
+          "time": "",
+          "done": true
         },
         {
           "id": "mu6qdohv048w",
