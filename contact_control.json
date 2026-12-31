@@ -975,24 +975,24 @@
         {
           "id": "mu6qvxvgside",
           "label": "提送施工Q7",
-          "date": "2027-06-29",
-          "endDate": "2027-06-29",
+          "date": "2027-06-30",
+          "endDate": "2027-06-30",
           "note": "",
           "time": ""
         },
         {
           "id": "mu6qvxvgdmk7",
           "label": "提送施工Q8",
-          "date": "2027-09-27",
-          "endDate": "2027-09-27",
+          "date": "2027-09-30",
+          "endDate": "2027-09-30",
           "note": "",
           "time": ""
         },
         {
           "id": "mu6qvxvgwif3",
           "label": "提送施工Q9",
-          "date": "2027-12-26",
-          "endDate": "2027-12-26",
+          "date": "2027-12-30",
+          "endDate": "2027-12-30",
           "note": "",
           "time": ""
         },
@@ -1123,6 +1123,15 @@
           "done": true
         },
         {
+          "id": "mw1rtuocjz2r",
+          "label": "拿補正的115Q3監測報告",
+          "date": "2026-11-05",
+          "endDate": "2026-11-05",
+          "note": "",
+          "time": "14:00",
+          "done": true
+        },
+        {
           "id": "mvytgsppi778",
           "label": "提送115Q4監測報告",
           "date": "2026-12-31",
@@ -1132,34 +1141,10 @@
           "done": true
         },
         {
-          "id": "mu6qdohv048w",
-          "label": "提送116Q1監測報告",
-          "date": "2027-03-31",
-          "endDate": "2027-03-31",
-          "note": "",
-          "time": ""
-        },
-        {
-          "id": "mu6qdohvf039",
-          "label": "提送116Q2監測報告",
-          "date": "2027-06-29",
-          "endDate": "2027-06-29",
-          "note": "",
-          "time": ""
-        },
-        {
-          "id": "mu6qdohv4117",
-          "label": "提送116Q3監測報告",
-          "date": "2027-09-27",
-          "endDate": "2027-09-27",
-          "note": "",
-          "time": ""
-        },
-        {
-          "id": "mu6qdohwwm7e",
-          "label": "提送116Q4監測報告",
-          "date": "2027-12-26",
-          "endDate": "2027-12-26",
+          "id": "my9go4at5v3d",
+          "label": "上傳AG表到群組確認內容",
+          "date": "2027-01-04",
+          "endDate": "2027-01-04",
           "note": "",
           "time": ""
         },
@@ -1172,6 +1157,22 @@
           "time": ""
         },
         {
+          "id": "mu6qdohv048w",
+          "label": "提送116Q1監測報告",
+          "date": "2027-03-31",
+          "endDate": "2027-03-31",
+          "note": "",
+          "time": ""
+        },
+        {
+          "id": "mu6qdohvf039",
+          "label": "提送116Q2監測報告",
+          "date": "2027-06-30",
+          "endDate": "2027-06-30",
+          "note": "",
+          "time": ""
+        },
+        {
           "id": "mvytkyz8tmhm",
           "label": "提送116上半年AG表&土方表",
           "date": "2027-07-30",
@@ -1180,27 +1181,26 @@
           "time": ""
         },
         {
-          "id": "mvytmihw6k75",
-          "label": "提送116下半年AG表&土方表",
-          "date": "2028-01-31",
-          "endDate": "2028-01-31",
+          "id": "mu6qdohv4117",
+          "label": "提送116Q3監測報告",
+          "date": "2027-09-30",
+          "endDate": "2027-09-30",
           "note": "",
           "time": ""
         },
         {
-          "id": "mw1rtuocjz2r",
-          "label": "拿補正的115Q3監測報告",
-          "date": "2026-11-05",
-          "endDate": "2026-11-05",
+          "id": "mu6qdohwwm7e",
+          "label": "提送116Q4監測報告",
+          "date": "2027-12-30",
+          "endDate": "2027-12-30",
           "note": "",
-          "time": "14:00",
-          "done": true
+          "time": ""
         },
         {
-          "id": "my9go4at5v3d",
-          "label": "上傳AG表到群組確認內容",
-          "date": "2027-01-04",
-          "endDate": "2027-01-04",
+          "id": "mvytmihw6k75",
+          "label": "提送116下半年AG表&土方表",
+          "date": "2028-01-31",
+          "endDate": "2028-01-31",
           "note": "",
           "time": ""
         }
@@ -1400,15 +1400,6 @@
           "done": true
         },
         {
-          "id": "mvt4uqh6je6k",
-          "label": "跟中環確認C01、附錄一資料提供",
-          "date": "2026-11-23",
-          "endDate": "2026-11-23",
-          "note": "",
-          "time": "",
-          "done": true
-        },
-        {
           "id": "mw0hud986n91",
           "label": "處理微型感測器合約+報價單",
           "date": "2026-11-04",
@@ -1436,6 +1427,15 @@
           "done": true
         },
         {
+          "id": "mvt4uqh6je6k",
+          "label": "跟中環確認C01、附錄一資料提供",
+          "date": "2026-11-23",
+          "endDate": "2026-11-23",
+          "note": "",
+          "time": "",
+          "done": true
+        },
+        {
           "id": "mxcv7a0f5pu7",
           "label": "這周前要取得承諾申報表內容",
           "date": "2026-12-18",
@@ -1449,6 +1449,38 @@
           "label": "這周確認現場工程進度情況，安裝剩下4台感測器",
           "date": "2027-01-05",
           "endDate": "2027-01-07",
+          "note": "",
+          "time": ""
+        },
+        {
+          "id": "myavtmqtslzs",
+          "label": "提送施工Q2",
+          "date": "2027-03-31",
+          "endDate": "2027-03-31",
+          "note": "",
+          "time": ""
+        },
+        {
+          "id": "myavwzyddncj",
+          "label": "提送施工Q2",
+          "date": "2027-06-30",
+          "endDate": "2027-06-30",
+          "note": "",
+          "time": ""
+        },
+        {
+          "id": "myavwzyesz8o",
+          "label": "提送施工Q3",
+          "date": "2027-09-30",
+          "endDate": "2027-09-30",
+          "note": "",
+          "time": ""
+        },
+        {
+          "id": "myavwzyemrc9",
+          "label": "提送施工Q4",
+          "date": "2027-12-30",
+          "endDate": "2027-12-31",
           "note": "",
           "time": ""
         }
